@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DB Strategy 2026 | Expertise Décisionnelle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #020617; color: #e2e8f0; }
+        .glass { background: rgba(15, 23, 42, 0.8); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+        .vision-card { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.05); transition: all 0.3s ease; }
+        .vision-card:hover { border-color: #3b82f6; background: rgba(255,255,255,0.05); }
+        .use-case-tag { background: rgba(59, 130, 246, 0.1); color: #60a5fa; padding: 4px 12px; border-radius: 8px; font-size: 0.75rem; font-weight: 600; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <nav class="fixed top-0 w-full z-50 glass py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold text-blue-500 tracking-tighter">DB.STRATÉGY</div>
+            <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest text-slate-400">
+                <a href="#mysql" class="hover:text-white transition">MySQL</a>
+                <a href="#sqlite" class="hover:text-white transition">SQLite</a>
+                <a href="#mongodb" class="hover:text-white transition">MongoDB</a>
+                <a href="#decision" class="hover:text-white transition text-blue-500">Guide de Choix</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="min-h-[70vh] flex flex-col justify-center items-center text-center px-6 pt-20">
+        <h1 class="text-5xl md:text-7xl font-black mb-6">Quelle base pour <br><span class="text-blue-500">quel projet ?</span></h1>
+        <p class="max-w-2xl text-slate-400 text-lg">L'expertise ne réside pas dans l'outil, mais dans la capacité à choisir le bon moteur pour la bonne destination.</p>
+    </section>
+
+    <section id="mysql" class="py-20 px-6 max-w-6xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="use-case-tag">Standard Industriel</span>
+                <h2 class="text-4xl font-bold mt-4 mb-6">MySQL : La Rigueur du Web</h2>
+                <p class="text-slate-400 mb-8">On utilise MySQL quand la **précision** et la **sécurité des relations** sont vitales. Si une donnée "A" dépend d'une donnée "B", MySQL est le gardien parfait.</p>
+                
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-blue-400 flex items-center gap-2"><i data-lucide="shopping-cart" class="w-4"></i> Pour quels sites ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Sites E-commerce (Amazon, Shopify), Systèmes Bancaires, ERP d'entreprises, CMS (WordPress).</p>
+                    </div>
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-blue-400 flex items-center gap-2"><i data-lucide="help-circle" class="w-4"></i> Pourquoi ce choix ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Parce que vous ne pouvez pas vous permettre qu'une commande client soit "perdue" ou "mal liée" à un paiement. MySQL garantit l'intégrité absolue.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800" class="rounded-3xl shadow-2xl opacity-80">
+        </div>
+    </section>
+
+    <section id="sqlite" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800" class="rounded-3xl shadow-2xl opacity-80 md:order-1 order-2">
+            <div class="md:order-2 order-1">
+                <span class="use-case-tag text-cyan-400 bg-cyan-400/10">Indépendance & Mobilité</span>
+                <h2 class="text-4xl font-bold mt-4 mb-6">SQLite : La Puissance de Proximité</h2>
+                <p class="text-slate-400 mb-8">On utilise SQLite pour la **vitesse locale**. C'est la base de données qui "vit" à l'intérieur de l'application, sans avoir besoin de parler à internet.</p>
+                
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-cyan-400 flex items-center gap-2"><i data-lucide="smartphone" class="w-4"></i> Pour quels sites/apps ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Applications Mobiles (Instagram, WhatsApp pour le cache), Logiciels de bureau (Adobe Reader), Objets Connectés (IoT).</p>
+                    </div>
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-cyan-400 flex items-center gap-2"><i data-lucide="help-circle" class="w-4"></i> Pourquoi ce choix ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Pour que l'application fonctionne même sans réseau. C'est le choix de la réactivité immédiate pour l'utilisateur final.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="mongodb" class="py-20 px-6 max-w-6xl mx-auto border-t border-slate-800">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+            <div>
+                <span class="use-case-tag text-green-400 bg-green-400/10">Agilité & Big Data</span>
+                <h2 class="text-4xl font-bold mt-4 mb-6">MongoDB : Le Cerveau du Big Data</h2>
+                <p class="text-slate-400 mb-8">On utilise MongoDB quand on ne sait pas à l'avance à quoi ressemblera la donnée. C'est le moteur de la **flexibilité** totale.</p>
+                
+                <div class="grid grid-cols-1 gap-4">
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-green-400 flex items-center gap-2"><i data-lucide="share-2" class="w-4"></i> Pour quels sites ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Réseaux Sociaux (Facebook, LinkedIn), Plateformes de Streaming (Netflix), Analyse de données IA, Big Data.</p>
+                    </div>
+                    <div class="vision-card p-5 rounded-2xl">
+                        <h4 class="font-bold text-green-400 flex items-center gap-2"><i data-lucide="help-circle" class="w-4"></i> Pourquoi ce choix ?</h4>
+                        <p class="text-sm text-slate-500 mt-2">Parce qu'un post Facebook peut contenir une image, une vidéo, un texte ou un sondage. MongoDB accepte tout sans broncher, là où le SQL casserait.</p>
+                    </div>
+                </div>
+            </div>
+            <img src="https://images.unsplash.com/photo-1551288049-bbda486387a3?auto=format&fit=crop&q=80&w=800" class="rounded-3xl shadow-2xl opacity-80">
+        </div>
+    </section>
+
+    <section id="decision" class="py-20 px-6 bg-blue-600/10 text-center">
+        <h2 class="text-3xl font-bold mb-10 italic">"Alors, quelle décision prendre ?"</h2>
+        <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-6">
+            <div class="p-6 bg-slate-900 rounded-2xl border-t-4 border-blue-500">
+                <p class="text-xs uppercase font-bold text-slate-500 mb-4 tracking-widest">Le Choix "Sécurité"</p>
+                <p class="text-sm italic">"Mon projet est un site e-commerce sérieux."</p>
+                <p class="mt-4 font-bold text-blue-500">➜ MySQL</p>
+            </div>
+            <div class="p-6 bg-slate-900 rounded-2xl border-t-4 border-cyan-400">
+                <p class="text-xs uppercase font-bold text-slate-500 mb-4 tracking-widest">Le Choix "Mobile"</p>
+                <p class="text-sm italic">"Je crée une application iPhone pour un usage local."</p>
+                <p class="mt-4 font-bold text-cyan-400">➜ SQLite</p>
+            </div>
+            <div class="p-6 bg-slate-900 rounded-2xl border-t-4 border-green-500">
+                <p class="text-xs uppercase font-bold text-slate-500 mb-4 tracking-widest">Le Choix "Innovation"</p>
+                <p class="text-sm italic">"Je développe un réseau social avec des données variées."</p>
+                <p class="mt-4 font-bold text-green-500">➜ MongoDB</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-600 text-xs border-t border-slate-900">
+        © 2026 - Veille Technologique Décisionnelle
+    </footer>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>
